@@ -267,7 +267,7 @@ jobs:
       # =========================
 
       - name: Checkout mrs
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
         with:
           ref: mrs
           path: mrs-branch
