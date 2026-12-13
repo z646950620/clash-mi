@@ -1,4 +1,3 @@
 +.aicoin.com
 +.shandianpro.com
 +.onedrive.com
-+.google.com
