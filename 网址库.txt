@@ -7,3 +7,5 @@
 +.forex.com
 +.onenote.com
 +.aicoin.com
+
+123
