@@ -11,6 +11,8 @@ on:
     branches:
       - main
     #paths-ignore:
+    paths:
+      - 'wangzhi.txt'
 
   # 支持 GitHub 网页手动执行
   workflow_dispatch:
